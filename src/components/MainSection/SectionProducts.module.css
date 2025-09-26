@@ -1,0 +1,43 @@
+.section__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section__title {
+  font-size: 42px;
+  font-family: "poppins";
+  font-weight: 600;
+}
+
+.products__info {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.products__filter {
+  display: flex;
+  gap: 1rem;
+}
+
+.products__filter p {
+  font-size: 13px;
+  color: #10151f;
+}
+
+.products__count p {
+  font-family: "poppins";
+  font-weight: 300;
+  color: #3e424a;
+  font-size: 11px;
+}
+
+.products__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+
+  display: flex;
+  justify-content: center;
+}

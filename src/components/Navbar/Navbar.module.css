@@ -1,0 +1,21 @@
+.container {
+  max-width: 1125px;
+  margin: 0 auto;
+}
+
+.header__nav {
+  display: flex;
+  padding-block: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav__links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav__link {
+  font-family: "Poppins";
+  color: #10151f;
+}
